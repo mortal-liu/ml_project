@@ -1,0 +1,12 @@
+git
+git-bloom-branch
+git-bloom-config
+git-bloom-generate
+git-bloom-import-upstream
+git-bloom-patch
+git-bloom-release
+git-receive-pack
+git-shell
+git-upload-archive
+git-upload-pack
+vcs-git
